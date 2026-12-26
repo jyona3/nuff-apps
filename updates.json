@@ -1,8 +1,24 @@
 {
   "apps": {
-    "copypocket": {"version": "1.1.1", "url": "https://github.com/jyona3/nuff-apps/releases/download/copypocket-v1.1.1/CopyPocket.zip", "notes": "日本語化しました。"},
-    "aesql": {"version": "1.2.4", "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.2.4/AeSQL.zip", "notes": "日本語化しました。"},
-    "nuffword": {"version": "1.2.1", "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffword-v1.2.1/nuffWord.zip", "notes": "日本語化しました。"},
-    "nuffexcel": {"version": "1.0.1", "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v1.0.1/nuffExcel.zip", "notes": "日本語化しました。"}
+    "copypocket": {
+      "version": "1.1.1",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/copypocket-v1.1.1/CopyPocket.zip",
+      "notes": "日本語化しました。"
+    },
+    "aesql": {
+      "version": "1.2.6",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.2.6/AeSQL.zip",
+      "notes": "自動更新配布の注記を更新（macos-latestで再ビルド）"
+    },
+    "nuffword": {
+      "version": "1.2.1",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffword-v1.2.1/nuffWord.zip",
+      "notes": "日本語化しました。"
+    },
+    "nuffexcel": {
+      "version": "1.0.1",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v1.0.1/nuffExcel.zip",
+      "notes": "日本語化しました。"
+    }
   }
 }
