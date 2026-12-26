@@ -6,9 +6,9 @@
       "notes": "自動更新配布の注記を更新（macos-latestで再ビルド）"
     },
     "aesql": {
-      "version": "1.2.8",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.2.8/AeSQL.zip",
-      "notes": "AeSQL 1.2.8: メイン画面レイアウトを単純化（真っ黒画面の修正）"
+      "version": "1.2.9",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.2.9/AeSQL.zip",
+      "notes": "コピペポケット1.1.3/AeSQL1.2.9/nuffExcel1.0.4: 新アイコン（Excelはセル白・枠ダーク）"
     },
     "nuffword": {
       "version": "1.2.1",
