@@ -6,9 +6,9 @@
       "notes": "自動更新配布の注記を更新（macos-latestで再ビルド）"
     },
     "aesql": {
-      "version": "1.2.6",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.2.6/AeSQL.zip",
-      "notes": "自動更新配布の注記を更新（macos-latestで再ビルド）"
+      "version": "1.2.7",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.2.7/AeSQL.zip",
+      "notes": "AeSQL 1.2.7: 接続後に画面が真っ黒になる問題と、DB名未設定でテーブル0件になる問題を修正"
     },
     "nuffword": {
       "version": "1.2.1",
