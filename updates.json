@@ -1,9 +1,9 @@
 {
   "apps": {
     "copypocket": {
-      "version": "1.1.1",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/copypocket-v1.1.1/CopyPocket.zip",
-      "notes": "日本語化しました。"
+      "version": "1.1.2",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/copypocket-v1.1.2/CopyPocket.zip",
+      "notes": "自動更新配布の注記を更新（macos-latestで再ビルド）"
     },
     "aesql": {
       "version": "1.2.6",
