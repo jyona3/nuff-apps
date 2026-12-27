@@ -16,9 +16,9 @@
       "notes": "日本語化しました。"
     },
     "nuffexcel": {
-      "version": "0.1.1",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.1/nuffExcel.zip",
-      "notes": "DMG配布への移行準備: updaterをDMG対応にし説明文をDMG仕様へ"
+      "version": "0.1.2",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.2/nuffExcel.dmg",
+      "notes": "AeSQL 1.3.4/nuffExcel 0.1.2/nuffWord 1.1.8: DMG公開"
     }
   }
 }
