@@ -18,7 +18,7 @@
     "nuffexcel": {
       "version": "0.1.14",
       "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.14/nuffExcel.zip",
-      "notes": "nuffExcel 0.1.14: 1文字目IME・選択色・ファイルタブ削除・選択シート表示・シートタブスクロール"
+      "notes": "nuffExcel 0.1.14追加: ツールチップ・リボン2行構成・結合2マスボタン・PDF大型化"
     }
   }
 }
