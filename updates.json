@@ -16,9 +16,9 @@
       "notes": "日本語化しました。"
     },
     "nuffexcel": {
-      "version": "0.1.0",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.0/nuffExcel.zip",
-      "notes": "nuffWord 1.1.5/nuffExcel 0.1.0: バージョン番号を付け直し"
+      "version": "0.1.1",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.1/nuffExcel.zip",
+      "notes": "DMG配布への移行準備: updaterをDMG対応にし説明文をDMG仕様へ"
     }
   }
 }
