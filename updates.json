@@ -6,9 +6,9 @@
       "notes": "nuffコピペ 1.1.4: アプリ名最終決定（旧コピペポケット）"
     },
     "aesql": {
-      "version": "1.3.2",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.3.2/AeSQL.zip",
-      "notes": "AeSQL 1.3.2: 終了後にプロセスが残る問題を修正"
+      "version": "1.3.3",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.3.3/AeSQL.zip",
+      "notes": "DMG配布への移行準備: updaterをDMG対応にし説明文をDMG仕様へ"
     },
     "nuffword": {
       "version": "1.2.1",
