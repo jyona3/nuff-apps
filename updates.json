@@ -16,9 +16,9 @@
       "notes": "日本語化しました。"
     },
     "nuffexcel": {
-      "version": "1.0.5",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v1.0.5/nuffExcel.zip",
-      "notes": "nuffWord 1.2.5/nuffExcel 1.0.5: ビルドエラー修正（Hashable・初期化順・型推論）"
+      "version": "0.1.0",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.0/nuffExcel.zip",
+      "notes": "nuffWord 1.1.5/nuffExcel 0.1.0: バージョン番号を付け直し"
     }
   }
 }
