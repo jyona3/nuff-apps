@@ -16,9 +16,9 @@
       "notes": "AeSQL 1.3.4/nuffExcel 0.1.2/nuffWord 1.1.8: DMG公開"
     },
     "nuffexcel": {
-      "version": "0.1.2",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.2/nuffExcel.dmg",
-      "notes": "AeSQL 1.3.4/nuffExcel 0.1.2/nuffWord 1.1.8: DMG公開"
+      "version": "0.1.4",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.4/nuffExcel.dmg",
+      "notes": "nuffExcel 0.1.4: Excel風表示・列幅行高ドラッグ・xlsx書式保持・関数追加"
     }
   }
 }
