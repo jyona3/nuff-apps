@@ -18,7 +18,7 @@
     "nuffexcel": {
       "version": "0.1.14",
       "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.14/nuffExcel.zip",
-      "notes": "nuffExcel 0.1.14追加: ツールチップ・リボン2行構成・結合2マスボタン・PDF大型化"
+      "notes": "nuffExcel 0.1.14: メニュー統合版ビルド修正"
     }
   }
 }
