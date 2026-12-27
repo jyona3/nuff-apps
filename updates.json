@@ -2,8 +2,8 @@
   "apps": {
     "copypocket": {
       "version": "1.1.6",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/copypocket-v1.1.6/CopyPocket.zip",
-      "notes": "DMG配布への移行準備: updaterをDMG対応にし説明文をDMG仕様へ"
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/copypocket-v1.1.6/CopyPocket.dmg",
+      "notes": "Update README.md"
     },
     "aesql": {
       "version": "1.3.3",
