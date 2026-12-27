@@ -6,9 +6,9 @@
       "notes": "コピペポケット1.1.3/AeSQL1.2.9/nuffExcel1.0.4: 新アイコン（Excelはセル白・枠ダーク）"
     },
     "aesql": {
-      "version": "1.3.0",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.3.0/AeSQL.zip",
-      "notes": "AeSQL 1.3.0: バージョン更新と区切り線の制約除去"
+      "version": "1.3.1",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.3.1/AeSQL.zip",
+      "notes": "AeSQL 1.3.1: ランチャー白背景、ファイル>開くでランチャー起動、バージョン方針"
     },
     "nuffword": {
       "version": "1.2.1",
