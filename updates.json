@@ -8,7 +8,7 @@
     "aesql": {
       "version": "1.2.9",
       "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.2.9/AeSQL.zip",
-      "notes": "コピペポケット1.1.3/AeSQL1.2.9/nuffExcel1.0.4: 新アイコン（Excelはセル白・枠ダーク）"
+      "notes": "AeSQL 1.3.0: メイン画面をフレーム計算レイアウトに組み替え"
     },
     "nuffword": {
       "version": "1.2.1",
