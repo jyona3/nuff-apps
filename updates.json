@@ -16,9 +16,9 @@
       "notes": "nuffWord 1.1.17 脆弱性・性能監査（更新先限定・zip-slip/XXE対策・自動保存裏スレッド）"
     },
     "nuffexcel": {
-      "version": "0.1.46",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.46/nuffExcel.zip",
-      "notes": "nuffExcel 0.1.46 脆弱性・性能監査（更新先限定・zip-slip/XXE/CSV対策・usedRange/フォントキャッシュ）"
+      "version": "0.1.47",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.47/nuffExcel.zip",
+      "notes": "nuffExcel 0.1.47 / nuffWord 1.1.18 / AeSQL 1.3.14: タブ✕縮小・タブ名直接編集・セッション復元（実ファイル再オープン）"
     }
   }
 }
