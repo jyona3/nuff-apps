@@ -16,9 +16,9 @@
       "notes": "nuffExcel 0.1.48 / nuffWord 1.1.19 / AeSQL 1.3.15: ショートカット記録フォーカス表示・Fn+F/⌃⌘F全画面・⌥⌘V値のみ貼り付け・一般設定追加"
     },
     "nuffexcel": {
-      "version": "0.1.48",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.48/nuffExcel.zip",
-      "notes": "nuffExcel 0.1.48 / nuffWord 1.1.19 / AeSQL 1.3.15: ショートカット記録フォーカス表示・Fn+F/⌃⌘F全画面・⌥⌘V値のみ貼り付け・一般設定追加"
+      "version": "0.1.49",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.49/nuffExcel.zip",
+      "notes": "nuffExcel 0.1.49: 罫線プリセット重ね掛け（外枠太・中細共存）・下線プリセット"
     }
   }
 }
