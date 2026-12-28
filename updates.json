@@ -16,9 +16,9 @@
       "notes": "nuffWord 1.1.14 NSRect.stroke修正"
     },
     "nuffexcel": {
-      "version": "0.1.23",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.23/nuffExcel.zip",
-      "notes": "nuffExcel 0.1.23 mergesスコープ修正"
+      "version": "0.1.29",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.29/nuffExcel.zip",
+      "notes": "nuffExcel 0.1.29 title.splitの型推論曖昧さを解消"
     }
   }
 }
