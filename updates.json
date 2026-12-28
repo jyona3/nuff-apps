@@ -11,9 +11,9 @@
       "notes": "AeSQL 1.3.10 フォルダ型タブUI（外側Query/テーブル・内側データ/カラム等・プロパティ/ソース、選択中が本文と接続）"
     },
     "nuffword": {
-      "version": "1.1.14",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffword-v1.1.14/nuffWord.zip",
-      "notes": "nuffWord 1.1.14 NSRect.stroke修正"
+      "version": "1.1.15",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffword-v1.1.15/nuffWord.zip",
+      "notes": "nuffWord 1.1.15 タブ化＋ショートカット（⌘N/⌘Option+←→/⌘W/⌘Q/Fn+F）＋設定画面で変更可能"
     },
     "nuffexcel": {
       "version": "0.1.43",
