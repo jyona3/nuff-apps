@@ -1,9 +1,9 @@
 {
   "apps": {
     "copypocket": {
-      "version": "1.1.10",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/copypocket-v1.1.10/nuffcopy.zip",
-      "notes": "nuffコピペ 1.1.10 履歴ショートカット表示修正"
+      "version": "1.1.11",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/copypocket-v1.1.11/nuffcopy.zip",
+      "notes": "nuffコピペ 1.1.11 Ctrl+Shift+V削除"
     },
     "aesql": {
       "version": "1.3.4",
