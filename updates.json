@@ -16,9 +16,9 @@
       "notes": "nuffWord 1.1.14 NSRect.stroke修正"
     },
     "nuffexcel": {
-      "version": "0.1.15",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.15/nuffExcel.zip",
-      "notes": "nuffExcel 0.1.15 列・行境界の矢印カーソル"
+      "version": "0.1.16",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.16/nuffExcel.zip",
+      "notes": "nuffExcel 0.1.16 セル上は白い太十字カーソル"
     }
   }
 }
