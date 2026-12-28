@@ -16,9 +16,9 @@
       "notes": "nuffWord 1.1.17 脆弱性・性能監査（更新先限定・zip-slip/XXE対策・自動保存裏スレッド）"
     },
     "nuffexcel": {
-      "version": "0.1.45",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.45/nuffExcel.zip",
-      "notes": "nuffExcel 0.1.45 設定真っ白修正＋⌘±ズーム/⌘F検索/⌘⇧F全検索/⌘H置換/⌘G・⌘⇧G前後検索＋ブックタブ名変更"
+      "version": "0.1.46",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.46/nuffExcel.zip",
+      "notes": "nuffExcel 0.1.46 脆弱性・性能監査（更新先限定・zip-slip/XXE/CSV対策・usedRange/フォントキャッシュ）"
     }
   }
 }
