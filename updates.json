@@ -16,9 +16,9 @@
       "notes": "nuffWord 1.1.15 タブ化＋ショートカット（⌘N/⌘Option+←→/⌘W/⌘Q/Fn+F）＋設定画面で変更可能"
     },
     "nuffexcel": {
-      "version": "0.1.44",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.44/nuffExcel.zip",
-      "notes": "nuffExcel 0.1.44 ブックタブ＋タブ移動/閉じる/終了/全画面ショートカット（設定・メニュー反映）"
+      "version": "0.1.45",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.45/nuffExcel.zip",
+      "notes": "nuffExcel 0.1.45 設定真っ白修正＋⌘±ズーム/⌘F検索/⌘⇧F全検索/⌘H置換/⌘G・⌘⇧G前後検索＋ブックタブ名変更"
     }
   }
 }
