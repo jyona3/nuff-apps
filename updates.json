@@ -11,9 +11,9 @@
       "notes": "AeSQL 1.3.12 タブ化＋ショートカット一式（⌘N新規クエリ/⌘⌥←→/⌘←→/⌘W/⌘Q/Fn+F/⌘±拡大縮小/⌘F検索/⌘⇧F全検索/⌘H置換/⌘G・⌘⇧G、設定＞ショートカットで変更可）"
     },
     "nuffword": {
-      "version": "1.1.15",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffword-v1.1.15/nuffWord.zip",
-      "notes": "nuffWord 1.1.15 タブ化＋ショートカット（⌘N/⌘Option+←→/⌘W/⌘Q/Fn+F）＋設定画面で変更可能"
+      "version": "1.1.17",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffword-v1.1.17/nuffWord.zip",
+      "notes": "nuffWord 1.1.17 脆弱性・性能監査（更新先限定・zip-slip/XXE対策・自動保存裏スレッド）"
     },
     "nuffexcel": {
       "version": "0.1.45",
