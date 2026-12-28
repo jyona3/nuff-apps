@@ -16,9 +16,9 @@
       "notes": "nuffWord 1.1.14 NSRect.stroke修正"
     },
     "nuffexcel": {
-      "version": "0.1.30",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.30/nuffExcel.zip",
-      "notes": "nuffExcel 0.1.30 フォント日本語名表示＋最近使ったフォント"
+      "version": "0.1.43",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffexcel-v0.1.43/nuffExcel.zip",
+      "notes": "nuffExcel 0.1.43 コメント末尾カンマ修正＋未使用余白変数削除（0.1.31〜全修正含む）"
     }
   }
 }
