@@ -3,7 +3,7 @@
     "aesql": {
       "version": "1.3.25",
       "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.3.25/AeSQL.zip",
-      "notes": ""
+      "notes": "build.sh 3本: 空配列のSWIFT_FLAGS展開をbash 3.2+set -uで落ちない形に修正"
     },
     "copypocket": {
       "version": "1.1.23",
