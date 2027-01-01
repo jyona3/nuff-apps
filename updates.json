@@ -18,7 +18,7 @@
     "nuffword": {
       "version": "1.1.27",
       "url": "https://github.com/jyona3/nuff-apps/releases/download/nuffword-v1.1.27/nuffWord.zip",
-      "notes": ""
+      "notes": "build.sh 3本: 空配列のSWIFT_FLAGS展開をbash 3.2+set -uで落ちない形に修正"
     }
   }
 }
