@@ -1,8 +1,8 @@
 {
   "apps": {
     "aesql": {
-      "version": "1.3.24",
-      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.3.24/AeSQL.zip",
+      "version": "1.3.25",
+      "url": "https://github.com/jyona3/nuff-apps/releases/download/aesql-v1.3.25/AeSQL.zip",
       "notes": ""
     },
     "copypocket": {
